@@ -10,7 +10,7 @@
             <label for="inputUrl">URLs to block:</label>
         </div>
         <textarea id="inputUrl"></textarea>
-        <div class="note">You should specify subdomains separately, including 'www'.</div>
+        <div class="note">You should specify subdomains separately, including 'www'. Some browsers hide 'www' in the address bar, but it is still part of the address: if you list example.com, www.example.com will not be blocked. This is a deliberate design choice.</div>
         <br/>
         <button id="saveInputUrl">Save</button>
         <div id="saveMessage"></div>
