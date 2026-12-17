@@ -12,4 +12,5 @@ The codebase you are working on is a browser extension for Google Chrome and Fir
 - Both are Manifest V3. The shared manifest is `manifests/base.json`; `manifests/chrome.json` and `manifests/firefox.json` hold only what differs between the browsers.
 - `node build.js` (or `npm run build`) creates the installable folders and store zips in `dist/`. Never edit `dist/`.
 - `node --test` (or `npm test`) runs the tests in `test/`. They need no browser and no dependencies.
+- `npm run screenshots` renders the store images in `store/` from the real extension pages; the scenes are in `store/scenes/`.
 - Do not add third-party libraries or dependencies.

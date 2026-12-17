@@ -6,6 +6,11 @@ body {
 }
 
 /* Popup Styles */
+/* Chrome makes a popup as narrow as its content allows; this keeps the settings button beside the status button. */
+.popup {
+    white-space: nowrap;
+}
+
 #currentStatus {
     padding: 10px;
     background-color: #1d70af;

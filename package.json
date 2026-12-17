@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "build": "node --test && node build.js",
-    "test": "node --test"
+    "test": "node --test",
+    "screenshots": "node store/screenshots.js"
   }
 }

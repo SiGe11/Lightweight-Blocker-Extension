@@ -1,7 +1,7 @@
 {
   "name": "Lightweight Blocker",
   "description": "A lightweight and secure site blocker, which respects your privacy.",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "manifest_version": 3,
   "permissions": ["storage", "webNavigation"],
   "icons": {
