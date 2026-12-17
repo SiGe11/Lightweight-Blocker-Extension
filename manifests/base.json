@@ -1,12 +1,15 @@
 {
   "name": "Lightweight Blocker",
   "description": "A lightweight and secure site blocker, which respects your privacy.",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "manifest_version": 3,
-  "background": {
-    "service_worker": "src/background.js"
+  "permissions": ["storage", "webNavigation"],
+  "icons": {
+    "16": "assets/images/icon_16.png",
+    "32": "assets/images/icon_32.png",
+    "48": "assets/images/icon_48.png",
+    "128": "assets/images/icon_128.png"
   },
-  "permissions": ["storage", "tabs"],
   "action": {
     "default_popup": "src/popup/popup.html",
     "default_icon": {

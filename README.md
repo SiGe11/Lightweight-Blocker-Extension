@@ -1,6 +1,6 @@
 # Lightweight Blocker
 
-A minimalist, lightweight site blocker extension for Google Chrome, with privacy and security in mind, for productivity.
+A minimalist, lightweight site blocker extension for Google Chrome and Firefox, with privacy and security in mind, for productivity.
 
 Add to Firefox: https://addons.mozilla.org/en-US/firefox/addon/lightweight-blocker/
 
@@ -18,11 +18,29 @@ private data.
 The whole extension is open source, under MIT license, at: https://github.com/SiGe11/Lightweight-Blocker-Extension
 
 ## Configuration
-You can configure which pages to block from the Options menu (accessed by right-clicking the extension's icon).
-You can list the pages to be blocked in the text area. These can be separated with spaces, commas or semicolons. The blocker distinguishes between subdomains. You should specify all subdomains, even 'www'.
+You can configure which pages to block from the Options menu (accessed by right-clicking the extension's icon, or with the settings button in its popup).
+You can list the pages to be blocked in the text area. These can be separated with spaces, commas, semicolons or line breaks. The blocker distinguishes between subdomains. You should specify all subdomains, even 'www'.
 
 By default, the blocker is inactive. You can activate it by left-clicking on the icon of the extension and clicking on the
 extension's current status.
+
+## Build
+Both browsers are built from the shared code in `extension/`. The differences between the manifests are in `manifests/`.
+You need Node.js and the `zip` command. There are no dependencies to install.
+
+```
+npm run build
+```
+
+This runs the tests, and only if they all pass, recreates `dist/chrome`, `dist/firefox`, and one zip per browser for the stores
+(`dist/lightweight-blocker-<version>-chrome.zip` and `-firefox.zip`). Each build contains the extension, its manifest and the licenses.
+`node build.js` builds without running the tests, and `npm test` runs only the tests. The tests need no browser.
+
+For a new release, change `version` in `manifests/base.json`; both builds take it from there.
+
+To try a build:
+- Chrome: open `chrome://extensions`, turn on Developer mode, click "Load unpacked", and select `dist/chrome`.
+- Firefox (140 or newer): open `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on", and select `dist/firefox/manifest.json`.
 
 ## FAQ
 ### Why do I see the loaded page for some seconds before it is blocked?

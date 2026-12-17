@@ -1,4 +1,9 @@
 .idea
 blocker.iml
 .DS_Store
-dist
+
+# build output of npm run build
+/dist/
+
+# in case anyone runs npm install; the project has no dependencies
+node_modules/

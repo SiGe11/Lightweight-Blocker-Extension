@@ -1,0 +1,8 @@
+{
+  "name": "lightweight-blocker",
+  "private": true,
+  "scripts": {
+    "build": "node --test && node build.js",
+    "test": "node --test"
+  }
+}

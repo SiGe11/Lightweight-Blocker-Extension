@@ -1,3 +1,5 @@
+if (!globalThis.browser) globalThis.browser = chrome;
+
 function showCurrentStatus() {
     browser.storage.local.get(['isEnabled']).then(function (result) {
         if (result.isEnabled === undefined) {
